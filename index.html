@@ -1,0 +1,97 @@
+ <!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="logo01.png">
+    <link href="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif" rel="stylesheet">
+    <title>MY WEB SITE</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+<div>
+     <!-- IMAGE SLIDE -->
+    <img src="../image53.jpg" class="slide">
+    <img src="../image54.jpg" class="slide">
+    <img src="../image55.jpg" class="slide">
+    <img src="../image56.jpg" class="slide">
+    <img src="../image57.jpg" class="slide">
+    <img src="../image58.jpg" class="slide">
+    <img src="../image59.jpg" class="slide">
+    <img src="../image60.png" class="slide">
+</div>
+ 
+
+    <!-- LOGIN MODAL -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Login</h2>
+            <form id="loginForm">
+                <label for="fname">Nom:</label>
+                <input type="text" id="fname" name="fname" placeholder="Votre nom" required>
+                
+                <label for="lname">Prénom:</label>
+                <input type="text" id="lname" name="lname" placeholder="Votre prénom" required>
+                
+                <button type="submit">Entrer</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- HEADER -->
+    <header>
+        <div class="navbar">
+            <div class="logo">
+                <a href="#"><img src="../image61.png" alt="logo"></a>
+            </div>
+            <ul class="links">
+                <li><a href="gallery.html">Home</a></li>
+                <li><a href="#">GALLERY</a></li>
+                <li><a href="#about-us">ABOUT US</a></li>
+            </ul>
+            <a href="#" class="action_btn">Login</a>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <h1>Welcome to My Gallery</h1>
+        <p>Discover beautiful images and download them in high quality</p>
+        <a href="gallery.html" class="explore-btn">Explore Gallery</a>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer" id="about-us">
+        <div class="footer-container">
+            <div class="footer-logo">
+                <h2>My Gallery</h2>
+                <p>Discover and download beautiful images.</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="about-us">About Us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-social">
+                <h3>Follow</h3>
+                <a href="#"><i class="fab fa-instagram"></i>instegram</a>
+                <a href="#"><i class="fab fa-twitter"></i>twitter</a>
+                <a href="https://github.com/balkhirmohamed85-dev/mysite" target="_blank"><i class="fab fa-github"></i>githup</a>
+            </div>
+        </div>
+
+        <p class="copyright">
+            © 2026 My Gallery. All rights reserved.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
